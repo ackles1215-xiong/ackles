@@ -1,0 +1,40 @@
+#!name=ackles 去广告
+#!desc=个人去广告合集，基于实测请求记录持续更新。包含：Grindr、翻咔。各 App 自有会员推广与主接口同域名，域名拦截无法去除。
+#!author=ackles1215-xiong
+#!homepage=https://github.com/ackles1215-xiong/ackles
+
+[Rule]
+# ===== Grindr（2026-12-24 实测）=====
+# AppLovin 广告
+DOMAIN-SUFFIX,applovin.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+# Google AdMob / AdSense
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+# PubMatic
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+# AppsFlyer 归因追踪
+DOMAIN-SUFFIX,appsflyersdk.com,REJECT
+
+# ===== 翻咔（2026-12-24 实测）=====
+# 腾讯优量汇 GDT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,sdkquic.e.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,gdtimg.com,REJECT
+# 百度联盟
+DOMAIN-SUFFIX,mobads.baidu.com,REJECT
+DOMAIN,mobads-logs.baidu.com,REJECT
+DOMAIN,mobads-pre-config.cdn.bcebos.com,REJECT
+DOMAIN,bgg.baidu.com,REJECT
+# 旺脉 ADX
+DOMAIN-SUFFIX,adwangmai.com,REJECT
+# 66mobi
+DOMAIN-SUFFIX,66mobi.com,REJECT
+# 数盟设备指纹追踪
+DOMAIN-SUFFIX,shuzilm.cn,REJECT
+
+# ===== 通用 =====
+# Apple 广告归因
+DOMAIN,api-adservices.apple.com,REJECT
+DOMAIN,ca.iadsdk.apple.com,REJECT

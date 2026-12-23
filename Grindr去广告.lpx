@@ -1,0 +1,22 @@
+#!name=Grindr 去广告
+#!desc=拦截 Grindr 内第三方广告 SDK（AppLovin / AdMob / PubMatic）与归因追踪（AppsFlyer）。基于 2026-12-24 实测请求记录生成。底部 XTRA 推广为 Grindr 自有 house ad，与正常接口同域名，域名拦截无法去除。
+#!author=Muse
+#!homepage=
+
+[Rule]
+# AppLovin 广告
+DOMAIN-SUFFIX,applovin.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+# Google AdMob / AdSense
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN,googleads.g.doubleclick.net,REJECT
+DOMAIN,securepubads.g.doubleclick.net,REJECT
+DOMAIN,pagead2.googlesyndication.com,REJECT
+# PubMatic
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+# AppsFlyer 归因追踪（非广告本体，拦截不影响使用）
+DOMAIN-SUFFIX,appsflyersdk.com,REJECT
+# Apple 广告归因
+DOMAIN,api-adservices.apple.com,REJECT
+DOMAIN,ca.iadsdk.apple.com,REJECT

@@ -1,0 +1,24 @@
+#!name=翻咔去广告
+#!desc=拦截翻咔内第三方广告联盟（腾讯优量汇 / 百度联盟 / 旺脉 / 66mobi）与设备指纹追踪。基于 2026-12-24 实测请求记录生成。翻咔自有会员推广与正常接口同域名（api.finka.cn），域名拦截无法去除。
+#!author=Muse
+#!homepage=
+
+[Rule]
+# 腾讯优量汇 GDT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,sdkquic.e.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,gdtimg.com,REJECT
+# 百度联盟
+DOMAIN-SUFFIX,mobads.baidu.com,REJECT
+DOMAIN,mobads-logs.baidu.com,REJECT
+DOMAIN,mobads-pre-config.cdn.bcebos.com,REJECT
+DOMAIN,bgg.baidu.com,REJECT
+# 旺脉 ADX
+DOMAIN-SUFFIX,adwangmai.com,REJECT
+# 66mobi
+DOMAIN-SUFFIX,66mobi.com,REJECT
+# 数盟设备指纹追踪（非广告本体，拦截不影响使用）
+DOMAIN-SUFFIX,shuzilm.cn,REJECT
+# Apple 广告归因
+DOMAIN,ca.iadsdk.apple.com,REJECT

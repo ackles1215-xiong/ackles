@@ -1,5 +1,5 @@
 #!name=ackles 去广告
-#!desc=个人去广告合集，基于实测请求记录持续更新。包含：Grindr、翻咔、新浪财经。各 App 自有会员推广与主接口同域名，域名拦截无法去除。更新时间：2026-12-24 02:45（新增新浪财经开屏广告）
+#!desc=个人去广告合集，基于实测请求记录持续更新。包含：Grindr、翻咔、新浪财经、豆瓣。各 App 自有会员推广与主接口同域名，域名拦截无法去除。更新时间：2026-12-24 02:46（新增新浪财经、豆瓣开屏广告）
 #!author=ackles1215-xiong
 #!homepage=https://github.com/ackles1215-xiong/ackles
 
@@ -41,6 +41,20 @@ DOMAIN,saxn.sina.com.cn,REJECT
 DOMAIN,ad.cj.sina.cn,REJECT
 # 新浪埋点追踪
 DOMAIN,beacon.sina.com.cn,REJECT
+
+# ===== 豆瓣（2026-12-24 实测，开屏广告）=====
+# 穿山甲 Pangle
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+# 有道 DSP
+DOMAIN-SUFFIX,dsp-impr2.youdao.com,REJECT
+DOMAIN,oimagec1.ydstatic.com,REJECT
+# 京东 DSP
+DOMAIN,dsp-x.jd.com,REJECT
+DOMAIN,janapi.jd.com,REJECT
+# 腾讯优量汇已在翻咔一节覆盖（sdk.e.qq.com / gdt.qq.com）
 
 # ===== 通用 =====
 # Apple 广告归因

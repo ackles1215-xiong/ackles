@@ -1,5 +1,5 @@
 #!name=ackles 去广告
-#!desc=个人去广告合集，基于实测请求记录持续更新。包含：Grindr、翻咔。各 App 自有会员推广与主接口同域名，域名拦截无法去除。更新时间：2026-12-24 02:43（合并 Grindr + 翻咔）
+#!desc=个人去广告合集，基于实测请求记录持续更新。包含：Grindr、翻咔、新浪财经。各 App 自有会员推广与主接口同域名，域名拦截无法去除。更新时间：2026-12-24 02:45（新增新浪财经开屏广告）
 #!author=ackles1215-xiong
 #!homepage=https://github.com/ackles1215-xiong/ackles
 
@@ -33,6 +33,14 @@ DOMAIN-SUFFIX,adwangmai.com,REJECT
 DOMAIN-SUFFIX,66mobi.com,REJECT
 # 数盟设备指纹追踪
 DOMAIN-SUFFIX,shuzilm.cn,REJECT
+
+# ===== 新浪财经（2026-12-24 实测，开屏广告）=====
+# 新浪广告系统 SAX
+DOMAIN,sax.sina.com.cn,REJECT
+DOMAIN,saxn.sina.com.cn,REJECT
+DOMAIN,ad.cj.sina.cn,REJECT
+# 新浪埋点追踪
+DOMAIN,beacon.sina.com.cn,REJECT
 
 # ===== 通用 =====
 # Apple 广告归因
